@@ -12,4 +12,4 @@
 -Tatar Zana  
 
 ## Dokumentacija:
-###_[Interview]()_
+###_[Interview](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/wiki/Interview)_
