@@ -13,3 +13,5 @@
 
 ## Dokumentacija:
 ###_[Interview](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/wiki/Interview)_
+
+###_[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Ponuda.pdf)_
