@@ -15,3 +15,5 @@
 ###_[Interview](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/wiki/Interview)_
 
 ###_[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Ponuda.pdf)_
+
+###_[Software Requirements Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/SRS-%20Softver%20za%20obra%C4%8Dun%20plata.pdf)_
