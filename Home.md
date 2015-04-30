@@ -20,4 +20,4 @@
 
 ###_[Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Dizajn%20sistema.pdf)_
 
-###_[Dizajn sistema - korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/SRS-%20Softver%20za%20obra%C4%8Dun%20plata.pdf)_
+###_[Dizajn sistema - korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Dizajn%20sistema%20-%20korisni%C4%8Dki%20interfejs.pdf)_
