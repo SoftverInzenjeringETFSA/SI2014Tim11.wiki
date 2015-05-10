@@ -21,3 +21,5 @@
 ###_[Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Dizajn%20sistema.pdf)_
 
 ###_[Dizajn sistema - korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Dizajn%20sistema%20-%20korisni%C4%8Dki%20interfejs.pdf)_
+
+###_[Uputstvo za rad sa projektom](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Uputstvo.pdf)_
