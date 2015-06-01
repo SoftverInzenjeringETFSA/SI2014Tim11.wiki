@@ -23,3 +23,7 @@
 ###_[Dizajn sistema - korisnički interfejs](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Dizajn%20sistema%20-%20korisni%C4%8Dki%20interfejs.pdf)_
 
 ###_[Uputstvo za rad sa projektom](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Documentation/Uputstvo.pdf)_
+
+###_[Uputstvo za instalaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Instalacija/Uputstvo%20za%20instalaciju.pdf)_
+
+###_[MD5 suma instalacijskog fajla](https://github.com/SoftverInzenjeringETFSA/SI2014Tim11/blob/master/Instalacija/MD5%20Instalacijskog%20fajla.txt)_
